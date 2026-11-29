@@ -1,1 +1,139 @@
-{"kit":"mpc-red","pages":[{"controls":[{"param":"HPF Freq","widget":"knob"},{"param":"LF Gain","polarity":"bipolar","widget":"knob"},{"param":"Mid Gain","polarity":"bipolar","widget":"knob"},{"param":"Mid Freq","widget":"knob"},{"param":"HF Gain","polarity":"bipolar","widget":"knob"},{"param":"Comp Thr","widget":"knob"},{"param":"Comp Ratio","widget":"knob"},{"param":"Comp Attack","widget":"knob"},{"param":"Comp Release","widget":"knob"}],"name":"STRIP"},{"controls":[{"param":"Color Drive","widget":"knob"},{"param":"Color Thr","widget":"knob"},{"param":"Color Ratio","widget":"knob"},{"param":"Color Attack","widget":"knob"},{"param":"Color Release","widget":"knob"}],"name":"COLOR"},{"controls":[{"param":"EQ HP","widget":"knob"},{"param":"EQ 100Hz","polarity":"bipolar","widget":"knob"},{"param":"EQ 500Hz","polarity":"bipolar","widget":"knob"},{"param":"EQ 10k","polarity":"bipolar","widget":"knob"}],"name":"EQ"},{"controls":[{"param":"Lim Thr","widget":"knob"},{"param":"Lim Ceil","widget":"knob"},{"param":"Lim Release","widget":"knob"},{"param":"Lim LF Mono","widget":"knob"},{"param":"Master","widget":"fader"},{"param":"Bypass","widget":"switch"}],"name":"LIMITER"}]}
+{
+  "kit": "amber",
+  "pages": [
+    {
+      "controls": [
+        {
+          "param": "HPF Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "LF Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "HF Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Ratio",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Release",
+          "widget": "knob"
+        }
+      ],
+      "name": "STRIP",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Color Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Color Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Color Ratio",
+          "widget": "knob"
+        },
+        {
+          "param": "Color Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Color Release",
+          "widget": "knob"
+        }
+      ],
+      "name": "COLOR",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "EQ HP",
+          "widget": "knob"
+        },
+        {
+          "param": "EQ 100Hz",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "EQ 500Hz",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "EQ 10k",
+          "polarity": "bipolar",
+          "widget": "knob"
+        }
+      ],
+      "name": "EQ",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Lim Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim Ceil",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim LF Mono",
+          "widget": "knob"
+        },
+        {
+          "param": "Master",
+          "widget": "fader"
+        },
+        {
+          "param": "Bypass",
+          "widget": "switch"
+        }
+      ],
+      "name": "LIMITER",
+      "background": "bg.png"
+    }
+  ],
+  "style": {
+    "background": "ff151515",
+    "accent": "ffc08d4e",
+    "text": "ffffffff",
+    "muted": "ff9a9a9e"
+  },
+  "knobImage": "knob.png",
+  "knobFrames": 127
+}

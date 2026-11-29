@@ -1,1 +1,143 @@
-{"kit":"mpc-red","pages":[{"controls":[{"param":"Input","widget":"knob"},{"param":"HPF Freq","widget":"knob"},{"param":"Master","widget":"fader"}],"name":"INPUT"},{"controls":[{"param":"LF Gain","polarity":"bipolar","widget":"knob"},{"param":"LM Gain","polarity":"bipolar","widget":"knob"},{"param":"HM Gain","polarity":"bipolar","widget":"knob"},{"param":"HF Gain","polarity":"bipolar","widget":"knob"}],"name":"EQ"},{"controls":[{"param":"Dyn Thr","widget":"knob"},{"param":"Dyn Ratio","widget":"knob"},{"param":"Dyn Attack","widget":"knob"},{"param":"Dyn Release","widget":"knob"},{"param":"Dyn Makeup","widget":"knob"}],"name":"DYNAMICS"},{"controls":[{"param":"Exciter Amt","widget":"knob"},{"overlay":"menu","param":"Exciter Mode","widget":"knob"}],"name":"EXCITER"},{"controls":[{"param":"Width","widget":"knob"},{"param":"LF Mono","widget":"knob"}],"name":"IMAGER"},{"controls":[{"param":"Max Thr","widget":"knob"},{"param":"Max Ceiling","widget":"knob"},{"param":"Max Release","widget":"knob"},{"overlay":"menu","param":"Max Character","widget":"knob"},{"param":"Dither","widget":"switch"},{"param":"Bypass","widget":"switch"}],"name":"MAXIMIZER"}]}
+{
+  "kit": "mpc-red",
+  "pages": [
+    {
+      "controls": [
+        {
+          "param": "Input",
+          "widget": "knob"
+        },
+        {
+          "param": "HPF Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "Master",
+          "widget": "fader"
+        }
+      ],
+      "name": "INPUT",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "LF Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "LM Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "HM Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "HF Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        }
+      ],
+      "name": "EQ",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Dyn Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Dyn Ratio",
+          "widget": "knob"
+        },
+        {
+          "param": "Dyn Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Dyn Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Dyn Makeup",
+          "widget": "knob"
+        }
+      ],
+      "name": "DYNAMICS",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Exciter Amt",
+          "widget": "knob"
+        },
+        {
+          "overlay": "menu",
+          "param": "Exciter Mode",
+          "widget": "knob"
+        }
+      ],
+      "name": "EXCITER",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Width",
+          "widget": "knob"
+        },
+        {
+          "param": "LF Mono",
+          "widget": "knob"
+        }
+      ],
+      "name": "IMAGER",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Max Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Max Ceiling",
+          "widget": "knob"
+        },
+        {
+          "param": "Max Release",
+          "widget": "knob"
+        },
+        {
+          "overlay": "menu",
+          "param": "Max Character",
+          "widget": "knob"
+        },
+        {
+          "param": "Dither",
+          "widget": "switch"
+        },
+        {
+          "param": "Bypass",
+          "widget": "switch"
+        }
+      ],
+      "name": "MAXIMIZER",
+      "background": "bg.png"
+    }
+  ],
+  "style": {
+    "background": "ff121213",
+    "accent": "ffe02030",
+    "text": "ffffffff",
+    "muted": "ff9a9a9e"
+  },
+  "knobImage": "knob.png",
+  "knobFrames": 127
+}

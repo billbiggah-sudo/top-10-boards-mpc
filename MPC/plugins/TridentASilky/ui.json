@@ -1,1 +1,144 @@
-{"kit":"mpc-red","pages":[{"controls":[{"param":"EQP Low","polarity":"bipolar","widget":"knob"},{"param":"EQP Low Mid","polarity":"bipolar","widget":"knob"},{"param":"EQP High Mid","polarity":"bipolar","widget":"knob"},{"param":"EQP High","polarity":"bipolar","widget":"knob"},{"param":"EQP Warmth","widget":"knob"}],"name":"EQP"},{"controls":[{"param":"HPF Freq","widget":"knob"},{"param":"LF Gain","polarity":"bipolar","widget":"knob"},{"param":"Mid Gain","polarity":"bipolar","widget":"knob"},{"param":"Mid Freq","widget":"knob"},{"param":"HF Gain","polarity":"bipolar","widget":"knob"},{"param":"Comp Thr","widget":"knob"},{"param":"Comp Ratio","widget":"knob"},{"param":"Comp Attack","widget":"knob"},{"param":"Comp Release","widget":"knob"}],"name":"STRIP"},{"controls":[{"param":"Enh Sub","widget":"knob"},{"param":"Enh Glue","widget":"knob"},{"param":"Enh Harm","widget":"knob"},{"param":"Enh Air","widget":"knob"},{"param":"Enh Side","widget":"knob"}],"name":"ENHANCER"},{"controls":[{"param":"Lim Thr","widget":"knob"},{"param":"Lim Ceil","widget":"knob"},{"param":"Lim Release","widget":"knob"},{"param":"Lim LF Mono","widget":"knob"},{"param":"Master","widget":"fader"},{"param":"Bypass","widget":"switch"}],"name":"LIMITER"}]}
+{
+  "kit": "cyan",
+  "pages": [
+    {
+      "controls": [
+        {
+          "param": "EQP Low",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "EQP Low Mid",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "EQP High Mid",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "EQP High",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "EQP Warmth",
+          "widget": "knob"
+        }
+      ],
+      "name": "EQP",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "HPF Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "LF Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "HF Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Ratio",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Release",
+          "widget": "knob"
+        }
+      ],
+      "name": "STRIP",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Enh Sub",
+          "widget": "knob"
+        },
+        {
+          "param": "Enh Glue",
+          "widget": "knob"
+        },
+        {
+          "param": "Enh Harm",
+          "widget": "knob"
+        },
+        {
+          "param": "Enh Air",
+          "widget": "knob"
+        },
+        {
+          "param": "Enh Side",
+          "widget": "knob"
+        }
+      ],
+      "name": "ENHANCER",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Lim Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim Ceil",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim LF Mono",
+          "widget": "knob"
+        },
+        {
+          "param": "Master",
+          "widget": "fader"
+        },
+        {
+          "param": "Bypass",
+          "widget": "switch"
+        }
+      ],
+      "name": "LIMITER",
+      "background": "bg.png"
+    }
+  ],
+  "style": {
+    "background": "ff14181b",
+    "accent": "ff45a8a0",
+    "text": "ffffffff",
+    "muted": "ff9a9a9e"
+  },
+  "knobImage": "knob.png",
+  "knobFrames": 127
+}

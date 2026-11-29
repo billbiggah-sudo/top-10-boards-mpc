@@ -1,1 +1,132 @@
-{"kit":"mpc-red","pages":[{"controls":[{"param":"Bank LP","widget":"knob"},{"param":"Bank Mid","widget":"knob"},{"param":"Bank HP","widget":"knob"}],"name":"BANK"},{"controls":[{"param":"HPF Freq","widget":"knob"},{"param":"LF Gain","polarity":"bipolar","widget":"knob"},{"param":"Mid Gain","polarity":"bipolar","widget":"knob"},{"param":"Mid Freq","widget":"knob"},{"param":"HF Gain","polarity":"bipolar","widget":"knob"},{"param":"Comp Thr","widget":"knob"},{"param":"Comp Ratio","widget":"knob"},{"param":"Comp Attack","widget":"knob"},{"param":"Comp Release","widget":"knob"}],"name":"STRIP"},{"controls":[{"param":"Enh Sub","widget":"knob"},{"param":"Enh Glue","widget":"knob"},{"param":"Enh Harm","widget":"knob"},{"param":"Enh Air","widget":"knob"},{"param":"Enh Side","widget":"knob"}],"name":"ENHANCER"},{"controls":[{"param":"Lim Thr","widget":"knob"},{"param":"Lim Ceil","widget":"knob"},{"param":"Lim Release","widget":"knob"},{"param":"Lim LF Mono","widget":"knob"},{"param":"Master","widget":"fader"},{"param":"Bypass","widget":"switch"}],"name":"LIMITER"}]}
+{
+  "kit": "mpc-red",
+  "pages": [
+    {
+      "controls": [
+        {
+          "param": "Bank LP",
+          "widget": "knob"
+        },
+        {
+          "param": "Bank Mid",
+          "widget": "knob"
+        },
+        {
+          "param": "Bank HP",
+          "widget": "knob"
+        }
+      ],
+      "name": "BANK",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "HPF Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "LF Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "HF Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Ratio",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Release",
+          "widget": "knob"
+        }
+      ],
+      "name": "STRIP",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Enh Sub",
+          "widget": "knob"
+        },
+        {
+          "param": "Enh Glue",
+          "widget": "knob"
+        },
+        {
+          "param": "Enh Harm",
+          "widget": "knob"
+        },
+        {
+          "param": "Enh Air",
+          "widget": "knob"
+        },
+        {
+          "param": "Enh Side",
+          "widget": "knob"
+        }
+      ],
+      "name": "ENHANCER",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Lim Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim Ceil",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim LF Mono",
+          "widget": "knob"
+        },
+        {
+          "param": "Master",
+          "widget": "fader"
+        },
+        {
+          "param": "Bypass",
+          "widget": "switch"
+        }
+      ],
+      "name": "LIMITER",
+      "background": "bg.png"
+    }
+  ],
+  "style": {
+    "background": "ff18171c",
+    "accent": "ffc01010",
+    "text": "ffffffff",
+    "muted": "ff9a9a9e"
+  },
+  "knobImage": "knob.png",
+  "knobFrames": 127
+}

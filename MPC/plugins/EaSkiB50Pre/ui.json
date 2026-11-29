@@ -1,1 +1,77 @@
-{"kit":"mpc-red","pages":[{"controls":[{"param":"Gain","widget":"knob"},{"param":"PHAT","widget":"switch"},{"param":"Phase","widget":"switch"},{"param":"Pad","widget":"switch"},{"param":"Z","widget":"switch"}],"name":"PREAMP"},{"controls":[{"param":"Low","polarity":"bipolar","widget":"knob"},{"param":"High","polarity":"bipolar","widget":"knob"},{"param":"EQ","widget":"switch"}],"name":"EQ"},{"controls":[{"param":"Output","widget":"knob"},{"param":"Master","widget":"fader"},{"param":"Bypass","widget":"switch"}],"name":"OUTPUT"}]}
+{
+  "kit": "amber",
+  "pages": [
+    {
+      "controls": [
+        {
+          "param": "Gain",
+          "widget": "knob"
+        },
+        {
+          "param": "PHAT",
+          "widget": "switch"
+        },
+        {
+          "param": "Phase",
+          "widget": "switch"
+        },
+        {
+          "param": "Pad",
+          "widget": "switch"
+        },
+        {
+          "param": "Z",
+          "widget": "switch"
+        }
+      ],
+      "name": "PREAMP",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Low",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "High",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "EQ",
+          "widget": "switch"
+        }
+      ],
+      "name": "EQ",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Output",
+          "widget": "knob"
+        },
+        {
+          "param": "Master",
+          "widget": "fader"
+        },
+        {
+          "param": "Bypass",
+          "widget": "switch"
+        }
+      ],
+      "name": "OUTPUT",
+      "background": "bg.png"
+    }
+  ],
+  "style": {
+    "background": "ff121212",
+    "accent": "ffe8a33d",
+    "text": "ffffffff",
+    "muted": "ff9a9a9e"
+  },
+  "knobImage": "knob.png",
+  "knobFrames": 127
+}

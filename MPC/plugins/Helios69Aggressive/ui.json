@@ -1,1 +1,104 @@
-{"kit":"mpc-red","pages":[{"controls":[{"param":"EQ HP","widget":"knob"},{"param":"EQ 100Hz","polarity":"bipolar","widget":"knob"},{"param":"EQ 2.5k","polarity":"bipolar","widget":"knob"},{"param":"EQ 12k","polarity":"bipolar","widget":"knob"}],"name":"EQ"},{"controls":[{"param":"Clip Drive","widget":"knob"},{"param":"Clip Shape","widget":"knob"}],"name":"CLIPPER"},{"controls":[{"param":"VCA Thr","widget":"knob"},{"param":"VCA Ratio","widget":"knob"},{"param":"VCA Attack","widget":"knob"},{"param":"VCA Release","widget":"knob"}],"name":"VCA COMP"},{"controls":[{"param":"Lim Thr","widget":"knob"},{"param":"Lim Ceil","widget":"knob"},{"param":"Lim Release","widget":"knob"},{"param":"Lim LF Mono","widget":"knob"},{"param":"Master","widget":"fader"},{"param":"Bypass","widget":"switch"}],"name":"LIMITER"}]}
+{
+  "kit": "amber",
+  "pages": [
+    {
+      "controls": [
+        {
+          "param": "EQ HP",
+          "widget": "knob"
+        },
+        {
+          "param": "EQ 100Hz",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "EQ 2.5k",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "EQ 12k",
+          "polarity": "bipolar",
+          "widget": "knob"
+        }
+      ],
+      "name": "EQ",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Clip Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Clip Shape",
+          "widget": "knob"
+        }
+      ],
+      "name": "CLIPPER",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "VCA Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "VCA Ratio",
+          "widget": "knob"
+        },
+        {
+          "param": "VCA Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "VCA Release",
+          "widget": "knob"
+        }
+      ],
+      "name": "VCA COMP",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Lim Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim Ceil",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim LF Mono",
+          "widget": "knob"
+        },
+        {
+          "param": "Master",
+          "widget": "fader"
+        },
+        {
+          "param": "Bypass",
+          "widget": "switch"
+        }
+      ],
+      "name": "LIMITER",
+      "background": "bg.png"
+    }
+  ],
+  "style": {
+    "background": "ff0e0e0e",
+    "accent": "ffd9a41c",
+    "text": "ffffffff",
+    "muted": "ff9a9a9e"
+  },
+  "knobImage": "knob.png",
+  "knobFrames": 127
+}

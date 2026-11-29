@@ -1,1 +1,128 @@
-{"kit":"mpc-red","pages":[{"controls":[{"param":"HPF","widget":"switch"},{"param":"HPF Freq","widget":"knob"},{"param":"LF Gain","polarity":"bipolar","widget":"knob"},{"param":"Mid Gain","polarity":"bipolar","widget":"knob"},{"param":"Mid Freq","widget":"knob"},{"param":"HF Gain","polarity":"bipolar","widget":"knob"},{"param":"Comp Thr","widget":"knob"},{"param":"Comp Ratio","widget":"knob"},{"param":"Comp Attack","widget":"knob"},{"param":"Comp Release","widget":"knob"}],"name":"STRIP"},{"controls":[{"param":"Bus Comp","widget":"switch"},{"param":"Bus Thr","widget":"knob"},{"param":"Bus Ratio","widget":"knob"},{"param":"Bus Attack","widget":"knob"},{"param":"Bus Auto","widget":"switch"}],"name":"BUS COMP"},{"controls":[{"param":"Width","widget":"knob"}],"name":"WIDTH"},{"controls":[{"param":"Lim Thr","widget":"knob"},{"param":"Lim Ceil","widget":"knob"},{"param":"Lim Release","widget":"knob"},{"param":"Lim LF Mono","widget":"knob"},{"param":"Master","widget":"fader"},{"param":"Bypass","widget":"switch"}],"name":"LIMITER"}]}
+{
+  "kit": "cyan",
+  "pages": [
+    {
+      "controls": [
+        {
+          "param": "HPF",
+          "widget": "switch"
+        },
+        {
+          "param": "HPF Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "LF Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "HF Gain",
+          "polarity": "bipolar",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Ratio",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Release",
+          "widget": "knob"
+        }
+      ],
+      "name": "STRIP",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Bus Comp",
+          "widget": "switch"
+        },
+        {
+          "param": "Bus Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Bus Ratio",
+          "widget": "knob"
+        },
+        {
+          "param": "Bus Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Bus Auto",
+          "widget": "switch"
+        }
+      ],
+      "name": "BUS COMP",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Width",
+          "widget": "knob"
+        }
+      ],
+      "name": "WIDTH",
+      "background": "bg.png"
+    },
+    {
+      "controls": [
+        {
+          "param": "Lim Thr",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim Ceil",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Lim LF Mono",
+          "widget": "knob"
+        },
+        {
+          "param": "Master",
+          "widget": "fader"
+        },
+        {
+          "param": "Bypass",
+          "widget": "switch"
+        }
+      ],
+      "name": "LIMITER",
+      "background": "bg.png"
+    }
+  ],
+  "style": {
+    "background": "ff141414",
+    "accent": "ff3b71c8",
+    "text": "ffffffff",
+    "muted": "ff9a9a9e"
+  },
+  "knobImage": "knob.png",
+  "knobFrames": 127
+}
