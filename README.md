@@ -1,9 +1,14 @@
-# Top 10 Boards — MPC One (Gen 1) Mastering VSTs
+# Top 10 Boards + EA-SKI B-50 — MPC One (Gen 1) VSTs
 
 Ten mastering chains for Akai MPC One Gen 1, MPC OS 3.10.1+, standalone.
 Each board from the Top 10 Boards mastering presets is one stereo VST2
 effect plugin: load it on the mix bus or Main Output and the whole
 4-stage chain runs in one insert.
+
+Plus one more: the **EA-SKI B-50-style discrete mic preamp**
+(`EaSkiB50Pre`) — pad, impedance switch, transformer-style gain stage,
+PHAT, 2-band EQ, output trim, phase invert. Load it on a vocal or
+drum-machine track, or on the mix bus.
 
 ## The 10 boards
 
@@ -19,6 +24,7 @@ effect plugin: load it on the mix bus or Main Output and the whole
 | 8 | Tg12345Vintage | EMI TG12345 — Abbey Road Vintage Soul | Gluey, vintage, warm, slightly dark | Vintage soul R&B, dusty samples, lo-fi hip-hop |
 | 9 | Helios69Aggressive | Helios Type 69 — Aggressive Trap Mid | Aggressive, mid-forward, rock energy | Aggressive trap, rage, hard-hitting drums |
 | 10 | Rnd5088Punch | Rupert Neve 5088 — Modern Neve Punch | Big, punchy, clean low end, open top | Modern trap + R&B crossover, big 808s |
+| 11 | EaSkiB50Pre | EA-SKI B-50 — discrete mic preamp | Transformer warmth, PHAT weight, 2-band EQ | Vocals, drum machines, mix-bus weight |
 
 Each plugin's README has its exact chain, programs and tweak-first notes.
 The preset values come from `top-10-boards-mastering-presets.md` — the
@@ -50,7 +56,7 @@ install through the microSD card in SD Card Access mode; the 3 knobs +
   enhancer, lookahead maximizer, 3-band filter bank)
 - `MPC/plugins/<Name>/` — one folder per plugin: `plugin.json`,
   `ui.json`, `src/plugin.cpp` (+ DSP headers), `README.md`
-- `tests/` — standalone g++ DSP checks (`test_boards.cpp`)
+- `tests/` — standalone g++ DSP checks (`test_boards.cpp`, `test_b50.cpp`)
 - `docs/images/` — UI mockups of each plugin's editor (mockups of the
   coded editors, not screenshots)
 
@@ -74,6 +80,12 @@ with 0 failures / 0 warnings.
   chains — original DSP, **not** the actual consoles, **not** official
   products of SSL / Neve / API / Trident / Harrison / EMI / Helios /
   Rupert Neve Designs, and **not** 1:1 emulations.
+- The B-50 preamp is "in the style of" the EA-SKI B-50 — **not** the
+  official DeAnalog B-50 plugin (being made with the designers, no
+  release date yet), **not** affiliated with E-A-SKI, T.H.E. Company
+  or DeAnalog, and **not** a 1:1 emulation. No official circuit specs
+  or EQ frequencies are published; the EQ frequencies here are musical
+  defaults (LOW ~100 Hz, HIGH ~10 kHz).
 - An MPC insert is stereo (2 in / 2 out, 44.1 kHz, no MIDI). Each
   plugin is a mix-bus mastering chain, not a whole console.
 - All values are starting points from the presets — set by ear on your
