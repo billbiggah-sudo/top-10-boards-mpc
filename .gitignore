@@ -1,0 +1,10 @@
+# Build + test artefacts (rebuilt by tools/build.py and the g++ tests)
+build/
+*.so
+*.dylib
+*.dll
+test_boards
+build-*.log
+# SDK working copies (plugins are copied into the SDK only to build)
+# (kept out of the repo; the canonical plugin folders are MPC/plugins/*/)
+.DS_Store
