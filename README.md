@@ -1,4 +1,4 @@
-# Top 10 Boards + EA-SKI B-50 — MPC One (Gen 1) VSTs
+# Top 10 Boards + EA-SKI B-50 + MasterSuite — MPC One (Gen 1) VSTs
 
 Ten mastering chains for Akai MPC One Gen 1, MPC OS 3.10.1+, standalone.
 Each board from the Top 10 Boards mastering presets is one stereo VST2
@@ -9,6 +9,11 @@ Plus one more: the **EA-SKI B-50-style discrete mic preamp**
 (`EaSkiB50Pre`) — pad, impedance switch, transformer-style gain stage,
 PHAT, 2-band EQ, output trim, phase invert. Load it on a vocal or
 drum-machine track, or on the mix bus.
+
+Plus a mastering suite: **MasterSuite** — an Ozone-style all-in-one
+chain (input trim + HPF, 4-band mastering EQ, dynamics, exciter,
+imager, maximizer, dither). Load it on the mix bus or Main Output,
+last in the chain.
 
 ## The 10 boards
 
@@ -25,6 +30,7 @@ drum-machine track, or on the mix bus.
 | 9 | Helios69Aggressive | Helios Type 69 — Aggressive Trap Mid | Aggressive, mid-forward, rock energy | Aggressive trap, rage, hard-hitting drums |
 | 10 | Rnd5088Punch | Rupert Neve 5088 — Modern Neve Punch | Big, punchy, clean low end, open top | Modern trap + R&B crossover, big 808s |
 | 11 | EaSkiB50Pre | EA-SKI B-50 — discrete mic preamp | Transformer warmth, PHAT weight, 2-band EQ | Vocals, drum machines, mix-bus weight |
+| 12 | MasterSuite | Ozone-style mastering suite | 4-band EQ, dynamics, exciter, imager, maximizer, dither | Final master, last in the chain |
 
 Each plugin's README has its exact chain, programs and tweak-first notes.
 The preset values come from `top-10-boards-mastering-presets.md` — the
@@ -53,10 +59,11 @@ install through the microSD card in SD Card Access mode; the 3 knobs +
 - `DSP/` — shared DSP core: `Ssl4000Dsp.h` (channel strip, biquads),
   `Ssl4000ConsoleDsp.h` (bus compressor), `Top10BoardsDsp.h`
   (EQ4, EQP tube EQ, soft clipper, tape saturation, M/S width,
-  enhancer, lookahead maximizer, 3-band filter bank)
+  enhancer, lookahead maximizer, 3-band filter bank),
+  `MasterSuiteDsp.h` (exciter + full mastering chain for MasterSuite)
 - `MPC/plugins/<Name>/` — one folder per plugin: `plugin.json`,
   `ui.json`, `src/plugin.cpp` (+ DSP headers), `README.md`
-- `tests/` — standalone g++ DSP checks (`test_boards.cpp`, `test_b50.cpp`)
+- `tests/` — standalone g++ DSP checks (`test_boards.cpp`, `test_b50.cpp`, `test_mastersuite.cpp`)
 - `docs/images/` — UI mockups of each plugin's editor (mockups of the
   coded editors, not screenshots)
 
@@ -86,6 +93,12 @@ with 0 failures / 0 warnings.
   or DeAnalog, and **not** a 1:1 emulation. No official circuit specs
   or EQ frequencies are published; the EQ frequencies here are musical
   defaults (LOW ~100 Hz, HIGH ~10 kHz).
+- MasterSuite is "in the style of" iZotope Ozone — **not** Ozone,
+  **not** affiliated with iZotope, and **not** a 1:1 emulation. What
+  Ozone can do that this cannot: Master Assistant (AI), IRC limiter
+  modes, spectral shaping, codec preview, multiband dynamics, per-band
+  exciter/imager. This is one fixed single-band chain with our own
+  limiter characters (Modern / Vintage / Transparent).
 - An MPC insert is stereo (2 in / 2 out, 44.1 kHz, no MIDI). Each
   plugin is a mix-bus mastering chain, not a whole console.
 - All values are starting points from the presets — set by ear on your
