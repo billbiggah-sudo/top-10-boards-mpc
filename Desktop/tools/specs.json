@@ -1,0 +1,1500 @@
+{
+  "Api1608Punch": {
+    "accent": "0xff4a90d9",
+    "latencyMs": 3.0,
+    "sections": [
+      {
+        "meter": "strip",
+        "params": [
+          [
+            "hpfOn",
+            "HPF"
+          ],
+          [
+            "hpfFreq",
+            "HPF FREQ"
+          ],
+          [
+            "lfGain",
+            "LF"
+          ],
+          [
+            "midGain",
+            "MID"
+          ],
+          [
+            "midFreq",
+            "MID FREQ"
+          ],
+          [
+            "hfGain",
+            "HF"
+          ],
+          [
+            "compThr",
+            "THRESHOLD"
+          ],
+          [
+            "compRatio",
+            "RATIO"
+          ],
+          [
+            "compAttack",
+            "ATTACK"
+          ],
+          [
+            "compRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "STRIP"
+      },
+      {
+        "meter": "bus",
+        "params": [
+          [
+            "vcaOn",
+            "VCA COMP"
+          ],
+          [
+            "vcaThr",
+            "THRESHOLD"
+          ],
+          [
+            "vcaRatio",
+            "RATIO"
+          ],
+          [
+            "vcaAttack",
+            "ATTACK"
+          ],
+          [
+            "vcaRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "VCA COMP"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "clipDrive",
+            "DRIVE"
+          ],
+          [
+            "clipShape",
+            "SHAPE"
+          ],
+          [
+            "clipMix",
+            "MIX"
+          ]
+        ],
+        "title": "CLIPPER"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "limThr",
+            "THRESHOLD"
+          ],
+          [
+            "limCeil",
+            "CEILING"
+          ],
+          [
+            "limRelease",
+            "RELEASE"
+          ],
+          [
+            "limLfMono",
+            "LF MONO"
+          ]
+        ],
+        "title": "LIMITER"
+      }
+    ],
+    "subtitle": "1608 PUNCH MASTERING CHAIN",
+    "title": "API 1608 - PUNCH"
+  },
+  "EaSkiB50Pre": {
+    "accent": "0xffe8a33d",
+    "isPreamp": true,
+    "latencyMs": 0.0,
+    "sections": [
+      {
+        "meter": "",
+        "params": [
+          [
+            "low",
+            "LOW"
+          ],
+          [
+            "high",
+            "HIGH"
+          ],
+          [
+            "gain",
+            "GAIN"
+          ],
+          [
+            "output",
+            "OUTPUT"
+          ]
+        ],
+        "title": "PREAMP"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "phat",
+            "PHAT"
+          ],
+          [
+            "phase",
+            "PHASE"
+          ],
+          [
+            "pad",
+            "-10dB"
+          ],
+          [
+            "z",
+            "Z"
+          ],
+          [
+            "eq",
+            "EQ"
+          ]
+        ],
+        "title": "SWITCHES"
+      }
+    ],
+    "subtitle": "CLASS A DISCRETE  -  500-SERIES",
+    "title": "EA-SKI B-50 STYLE PREAMP"
+  },
+  "Harrison32CGlue": {
+    "accent": "0xffd08030",
+    "curve": [
+      {
+        "freq": 0,
+        "freqId": "eqHp",
+        "type": "hp"
+      },
+      {
+        "freq": 100,
+        "gainId": "eqB2",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 500,
+        "gainId": "eqB3",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 10000,
+        "gainId": "eqHs",
+        "q": 0.9,
+        "type": "highshelf"
+      }
+    ],
+    "latencyMs": 5.0,
+    "sections": [
+      {
+        "meter": "strip",
+        "params": [
+          [
+            "hpfFreq",
+            "HPF FREQ"
+          ],
+          [
+            "lfGain",
+            "LF"
+          ],
+          [
+            "midGain",
+            "MID"
+          ],
+          [
+            "midFreq",
+            "MID FREQ"
+          ],
+          [
+            "hfGain",
+            "HF"
+          ],
+          [
+            "compThr",
+            "THRESHOLD"
+          ],
+          [
+            "compRatio",
+            "RATIO"
+          ],
+          [
+            "compAttack",
+            "ATTACK"
+          ],
+          [
+            "compRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "STRIP"
+      },
+      {
+        "meter": "bus",
+        "params": [
+          [
+            "colorDrive",
+            "DRIVE"
+          ],
+          [
+            "colorThr",
+            "THRESHOLD"
+          ],
+          [
+            "colorRatio",
+            "RATIO"
+          ],
+          [
+            "colorAttack",
+            "ATTACK"
+          ],
+          [
+            "colorRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "COLOUR COMP"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "eqHp",
+            "HP"
+          ],
+          [
+            "eqB2",
+            "100 Hz"
+          ],
+          [
+            "eqB3",
+            "500 Hz"
+          ],
+          [
+            "eqHs",
+            "10k"
+          ]
+        ],
+        "title": "EQ"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "limThr",
+            "THRESHOLD"
+          ],
+          [
+            "limCeil",
+            "CEILING"
+          ],
+          [
+            "limRelease",
+            "RELEASE"
+          ],
+          [
+            "limLfMono",
+            "LF MONO"
+          ]
+        ],
+        "title": "LIMITER"
+      }
+    ],
+    "subtitle": "32C GLUE MASTERING CHAIN",
+    "title": "HARRISON 32C - GLUE"
+  },
+  "Helios69Aggressive": {
+    "accent": "0xffe06020",
+    "curve": [
+      {
+        "freq": 0,
+        "freqId": "eqHp",
+        "type": "hp"
+      },
+      {
+        "freq": 100,
+        "gainId": "eqB2",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 2500,
+        "gainId": "eqB3",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 12000,
+        "gainId": "eqHs",
+        "q": 0.9,
+        "type": "highshelf"
+      }
+    ],
+    "latencyMs": 3.0,
+    "sections": [
+      {
+        "meter": "",
+        "params": [
+          [
+            "eqHp",
+            "HP"
+          ],
+          [
+            "eqB2",
+            "100 Hz"
+          ],
+          [
+            "eqB3",
+            "2.5k"
+          ],
+          [
+            "eqHs",
+            "12k"
+          ]
+        ],
+        "title": "EQ"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "clipDrive",
+            "DRIVE"
+          ],
+          [
+            "clipShape",
+            "SHAPE"
+          ]
+        ],
+        "title": "CLIPPER"
+      },
+      {
+        "meter": "bus",
+        "params": [
+          [
+            "vcaThr",
+            "THRESHOLD"
+          ],
+          [
+            "vcaRatio",
+            "RATIO"
+          ],
+          [
+            "vcaAttack",
+            "ATTACK"
+          ],
+          [
+            "vcaRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "VCA COMP"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "limThr",
+            "THRESHOLD"
+          ],
+          [
+            "limCeil",
+            "CEILING"
+          ],
+          [
+            "limRelease",
+            "RELEASE"
+          ],
+          [
+            "limLfMono",
+            "LF MONO"
+          ]
+        ],
+        "title": "LIMITER"
+      }
+    ],
+    "subtitle": "69 AGGRESSIVE MASTERING CHAIN",
+    "title": "HELIOS 69 - AGGRESSIVE"
+  },
+  "MasterSuite": {
+    "accent": "0xffe02030",
+    "curve": [
+      {
+        "freq": 80,
+        "gainId": "lfgain",
+        "q": 0.9,
+        "type": "lowshelf"
+      },
+      {
+        "freq": 0,
+        "freqId": "hpfreq",
+        "type": "hp"
+      },
+      {
+        "freq": 300,
+        "gainId": "lmgain",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 3000,
+        "gainId": "hmgain",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 12000,
+        "gainId": "hfgain",
+        "q": 0.9,
+        "type": "highshelf"
+      }
+    ],
+    "hasSpectrum": true,
+    "latencyMs": 5.0,
+    "sections": [
+      {
+        "meter": "",
+        "params": [
+          [
+            "hpfreq",
+            "HPF"
+          ],
+          [
+            "lfgain",
+            "LF"
+          ],
+          [
+            "lmgain",
+            "LM"
+          ],
+          [
+            "hmgain",
+            "HM"
+          ],
+          [
+            "hfgain",
+            "HF"
+          ]
+        ],
+        "title": "EQ"
+      },
+      {
+        "meter": "dyn",
+        "params": [
+          [
+            "dynthr",
+            "THRESHOLD"
+          ],
+          [
+            "dynratio",
+            "RATIO"
+          ],
+          [
+            "dynattack",
+            "ATTACK"
+          ],
+          [
+            "dynrelease",
+            "RELEASE"
+          ],
+          [
+            "dynmakeup",
+            "MAKEUP"
+          ]
+        ],
+        "title": "DYNAMICS"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "excamt",
+            "AMOUNT"
+          ],
+          [
+            "excmode",
+            "MODE"
+          ]
+        ],
+        "title": "EXCITER"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "width",
+            "WIDTH"
+          ],
+          [
+            "lfmono",
+            "LF MONO"
+          ]
+        ],
+        "title": "IMAGER"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "maxthr",
+            "THRESHOLD"
+          ],
+          [
+            "maxceil",
+            "CEILING"
+          ],
+          [
+            "maxrelease",
+            "RELEASE"
+          ],
+          [
+            "maxchar",
+            "CHARACTER"
+          ]
+        ],
+        "title": "MAXIMIZER"
+      }
+    ],
+    "subtitle": "IN THE STYLE OF OZONE",
+    "title": "MASTER SUITE"
+  },
+  "Neve8078Warm": {
+    "accent": "0xffd8a24a",
+    "curve": [
+      {
+        "freq": 30,
+        "type": "hp"
+      },
+      {
+        "freq": 60,
+        "gainId": "eqpLowGain",
+        "q": 0.9,
+        "type": "lowshelf"
+      },
+      {
+        "freq": 250,
+        "gainId": "eqpLowMid",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 2000,
+        "gainId": "eqpHighMid",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 10000,
+        "gainId": "eqpHighGain",
+        "q": 0.9,
+        "type": "highshelf"
+      }
+    ],
+    "latencyMs": 5.0,
+    "sections": [
+      {
+        "meter": "strip",
+        "params": [
+          [
+            "hpfOn",
+            "HPF"
+          ],
+          [
+            "hpfFreq",
+            "HPF FREQ"
+          ],
+          [
+            "lfGain",
+            "LF"
+          ],
+          [
+            "midGain",
+            "MID"
+          ],
+          [
+            "midFreq",
+            "MID FREQ"
+          ],
+          [
+            "hfGain",
+            "HF"
+          ],
+          [
+            "compThr",
+            "THRESHOLD"
+          ],
+          [
+            "compRatio",
+            "RATIO"
+          ],
+          [
+            "compAttack",
+            "ATTACK"
+          ],
+          [
+            "compRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "STRIP"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "eqpLowGain",
+            "LOW SHELF"
+          ],
+          [
+            "eqpLowMid",
+            "LOW-MID"
+          ],
+          [
+            "eqpHighMid",
+            "HIGH-MID"
+          ],
+          [
+            "eqpHighGain",
+            "HIGH SHELF"
+          ],
+          [
+            "warmth",
+            "WARMTH"
+          ]
+        ],
+        "title": "TUBE EQ"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "colorOn",
+            "COLOUR COMP"
+          ],
+          [
+            "colorDrive",
+            "DRIVE"
+          ],
+          [
+            "colorThr",
+            "THRESHOLD"
+          ],
+          [
+            "colorRatio",
+            "RATIO"
+          ],
+          [
+            "colorAttack",
+            "ATTACK"
+          ],
+          [
+            "colorRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "COLOUR COMP"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "limThr",
+            "THRESHOLD"
+          ],
+          [
+            "limCeil",
+            "CEILING"
+          ],
+          [
+            "limRelease",
+            "RELEASE"
+          ],
+          [
+            "limLfMono",
+            "LF MONO"
+          ]
+        ],
+        "title": "LIMITER"
+      }
+    ],
+    "subtitle": "8078 WARM MASTERING CHAIN",
+    "title": "NEVE 8078 - WARM SOUL"
+  },
+  "Neve88RClean": {
+    "accent": "0xff9ab0c0",
+    "curve": [
+      {
+        "freq": 0,
+        "freqId": "eqHpFreq",
+        "type": "hp"
+      },
+      {
+        "freq": 120,
+        "gainId": "eqB2Gain",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 350,
+        "gainId": "eqB3Gain",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 12000,
+        "gainId": "eqHsGain",
+        "q": 0.9,
+        "type": "highshelf"
+      }
+    ],
+    "latencyMs": 5.0,
+    "sections": [
+      {
+        "meter": "",
+        "params": [
+          [
+            "eqHpFreq",
+            "HP"
+          ],
+          [
+            "eqB2Gain",
+            "120 Hz"
+          ],
+          [
+            "eqB3Gain",
+            "350 Hz"
+          ],
+          [
+            "eqHsGain",
+            "12k"
+          ]
+        ],
+        "title": "EQ"
+      },
+      {
+        "meter": "strip",
+        "params": [
+          [
+            "hpfOn",
+            "HPF"
+          ],
+          [
+            "hpfFreq",
+            "HPF FREQ"
+          ],
+          [
+            "lfGain",
+            "LF"
+          ],
+          [
+            "midGain",
+            "MID"
+          ],
+          [
+            "midFreq",
+            "MID FREQ"
+          ],
+          [
+            "hfGain",
+            "HF"
+          ],
+          [
+            "compThr",
+            "THRESHOLD"
+          ],
+          [
+            "compRatio",
+            "RATIO"
+          ],
+          [
+            "compAttack",
+            "ATTACK"
+          ],
+          [
+            "compRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "STRIP"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "enhSub",
+            "SUB"
+          ],
+          [
+            "enhGlue",
+            "GLUE"
+          ],
+          [
+            "enhHarm",
+            "HARMONICS"
+          ],
+          [
+            "enhAir",
+            "AIR"
+          ],
+          [
+            "enhSide",
+            "SIDE"
+          ]
+        ],
+        "title": "ENHANCER"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "limThr",
+            "THRESHOLD"
+          ],
+          [
+            "limCeil",
+            "CEILING"
+          ],
+          [
+            "limRelease",
+            "RELEASE"
+          ],
+          [
+            "limLfMono",
+            "LF MONO"
+          ]
+        ],
+        "title": "LIMITER"
+      }
+    ],
+    "subtitle": "88R CLEAN MASTERING CHAIN",
+    "title": "NEVE 88R - CLEAN"
+  },
+  "Rnd5088Punch": {
+    "accent": "0xffc03030",
+    "latencyMs": 5.0,
+    "sections": [
+      {
+        "meter": "",
+        "params": [
+          [
+            "bankLp",
+            "LOW"
+          ],
+          [
+            "bankBp",
+            "MID"
+          ],
+          [
+            "bankHp",
+            "HIGH"
+          ]
+        ],
+        "title": "FILTER BANK"
+      },
+      {
+        "meter": "strip",
+        "params": [
+          [
+            "hpfFreq",
+            "HPF FREQ"
+          ],
+          [
+            "lfGain",
+            "LF"
+          ],
+          [
+            "midGain",
+            "MID"
+          ],
+          [
+            "midFreq",
+            "MID FREQ"
+          ],
+          [
+            "hfGain",
+            "HF"
+          ],
+          [
+            "compThr",
+            "THRESHOLD"
+          ],
+          [
+            "compRatio",
+            "RATIO"
+          ],
+          [
+            "compAttack",
+            "ATTACK"
+          ],
+          [
+            "compRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "STRIP"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "enhSub",
+            "SUB"
+          ],
+          [
+            "enhGlue",
+            "GLUE"
+          ],
+          [
+            "enhHarm",
+            "HARMONICS"
+          ],
+          [
+            "enhAir",
+            "AIR"
+          ],
+          [
+            "enhSide",
+            "SIDE"
+          ]
+        ],
+        "title": "ENHANCER"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "limThr",
+            "THRESHOLD"
+          ],
+          [
+            "limCeil",
+            "CEILING"
+          ],
+          [
+            "limRelease",
+            "RELEASE"
+          ],
+          [
+            "limLfMono",
+            "LF MONO"
+          ]
+        ],
+        "title": "LIMITER"
+      }
+    ],
+    "subtitle": "5088 PUNCH MASTERING CHAIN",
+    "title": "RND 5088 - PUNCH"
+  },
+  "Ssl4000GMaster": {
+    "accent": "0xffd02020",
+    "latencyMs": 5.0,
+    "sections": [
+      {
+        "meter": "strip",
+        "params": [
+          [
+            "hpfOn",
+            "HPF"
+          ],
+          [
+            "hpfFreq",
+            "HPF FREQ"
+          ],
+          [
+            "lfGain",
+            "LF"
+          ],
+          [
+            "midGain",
+            "MID"
+          ],
+          [
+            "midFreq",
+            "MID FREQ"
+          ],
+          [
+            "hfGain",
+            "HF"
+          ],
+          [
+            "compThr",
+            "THRESHOLD"
+          ],
+          [
+            "compRatio",
+            "RATIO"
+          ],
+          [
+            "compAttack",
+            "ATTACK"
+          ],
+          [
+            "compRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "STRIP"
+      },
+      {
+        "meter": "bus",
+        "params": [
+          [
+            "busOn",
+            "BUS COMP"
+          ],
+          [
+            "busThr",
+            "THRESHOLD"
+          ],
+          [
+            "busRatio",
+            "RATIO"
+          ],
+          [
+            "busAttack",
+            "ATTACK"
+          ],
+          [
+            "busAuto",
+            "AUTO REL"
+          ]
+        ],
+        "title": "BUS COMP"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "eq3k",
+            "3K"
+          ],
+          [
+            "eq12k",
+            "12K"
+          ]
+        ],
+        "title": "EQ"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "limThr",
+            "THRESHOLD"
+          ],
+          [
+            "limCeil",
+            "CEILING"
+          ],
+          [
+            "limRelease",
+            "RELEASE"
+          ],
+          [
+            "limLfMono",
+            "LF MONO"
+          ]
+        ],
+        "title": "LIMITER"
+      }
+    ],
+    "subtitle": "4000 G MASTERING CHAIN",
+    "title": "SSL 4000 G - DRE BIG & CLEAN"
+  },
+  "Ssl9000JOpen": {
+    "accent": "0xff7a9cc0",
+    "latencyMs": 5.0,
+    "sections": [
+      {
+        "meter": "strip",
+        "params": [
+          [
+            "hpfOn",
+            "HPF"
+          ],
+          [
+            "hpfFreq",
+            "HPF FREQ"
+          ],
+          [
+            "lfGain",
+            "LF"
+          ],
+          [
+            "midGain",
+            "MID"
+          ],
+          [
+            "midFreq",
+            "MID FREQ"
+          ],
+          [
+            "hfGain",
+            "HF"
+          ],
+          [
+            "compThr",
+            "THRESHOLD"
+          ],
+          [
+            "compRatio",
+            "RATIO"
+          ],
+          [
+            "compAttack",
+            "ATTACK"
+          ],
+          [
+            "compRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "STRIP"
+      },
+      {
+        "meter": "bus",
+        "params": [
+          [
+            "busOn",
+            "BUS COMP"
+          ],
+          [
+            "busThr",
+            "THRESHOLD"
+          ],
+          [
+            "busRatio",
+            "RATIO"
+          ],
+          [
+            "busAttack",
+            "ATTACK"
+          ],
+          [
+            "busAuto",
+            "AUTO REL"
+          ]
+        ],
+        "title": "BUS COMP"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "width",
+            "WIDTH"
+          ]
+        ],
+        "title": "WIDTH"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "limThr",
+            "THRESHOLD"
+          ],
+          [
+            "limCeil",
+            "CEILING"
+          ],
+          [
+            "limRelease",
+            "RELEASE"
+          ],
+          [
+            "limLfMono",
+            "LF MONO"
+          ]
+        ],
+        "title": "LIMITER"
+      }
+    ],
+    "subtitle": "9000 J OPEN MASTERING CHAIN",
+    "title": "SSL 9000 J - OPEN"
+  },
+  "Tg12345Vintage": {
+    "accent": "0xffc8a060",
+    "latencyMs": 5.0,
+    "sections": [
+      {
+        "meter": "",
+        "params": [
+          [
+            "tapeDrive",
+            "DRIVE"
+          ],
+          [
+            "tapeMix",
+            "MIX"
+          ]
+        ],
+        "title": "TAPE"
+      },
+      {
+        "meter": "strip",
+        "params": [
+          [
+            "hpfFreq",
+            "HPF FREQ"
+          ],
+          [
+            "lfGain",
+            "LF"
+          ],
+          [
+            "midGain",
+            "MID"
+          ],
+          [
+            "midFreq",
+            "MID FREQ"
+          ],
+          [
+            "hfGain",
+            "HF"
+          ],
+          [
+            "compThr",
+            "THRESHOLD"
+          ],
+          [
+            "compRatio",
+            "RATIO"
+          ],
+          [
+            "compAttack",
+            "ATTACK"
+          ],
+          [
+            "compRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "STRIP"
+      },
+      {
+        "meter": "bus",
+        "params": [
+          [
+            "colorDrive",
+            "DRIVE"
+          ],
+          [
+            "colorThr",
+            "THRESHOLD"
+          ],
+          [
+            "colorRatio",
+            "RATIO"
+          ],
+          [
+            "colorAttack",
+            "ATTACK"
+          ],
+          [
+            "colorRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "COLOUR COMP"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "limThr",
+            "THRESHOLD"
+          ],
+          [
+            "limCeil",
+            "CEILING"
+          ],
+          [
+            "limRelease",
+            "RELEASE"
+          ],
+          [
+            "limLfMono",
+            "LF MONO"
+          ]
+        ],
+        "title": "LIMITER"
+      }
+    ],
+    "subtitle": "TG12345 VINTAGE MASTERING CHAIN",
+    "title": "TG12345 - VINTAGE"
+  },
+  "TridentASilky": {
+    "accent": "0xff50a8a0",
+    "curve": [
+      {
+        "freq": 30,
+        "type": "hp"
+      },
+      {
+        "freq": 60,
+        "gainId": "eqpLow",
+        "q": 0.9,
+        "type": "lowshelf"
+      },
+      {
+        "freq": 300,
+        "gainId": "eqpLowMid",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 3000,
+        "gainId": "eqpHighMid",
+        "q": 1.0,
+        "type": "peak"
+      },
+      {
+        "freq": 12000,
+        "gainId": "eqpHigh",
+        "q": 0.9,
+        "type": "highshelf"
+      }
+    ],
+    "latencyMs": 5.0,
+    "sections": [
+      {
+        "meter": "",
+        "params": [
+          [
+            "eqpLow",
+            "LOW"
+          ],
+          [
+            "eqpLowMid",
+            "LOW-MID"
+          ],
+          [
+            "eqpHighMid",
+            "HIGH-MID"
+          ],
+          [
+            "eqpHigh",
+            "HIGH"
+          ],
+          [
+            "eqpWarmth",
+            "WARMTH"
+          ]
+        ],
+        "title": "TUBE EQ"
+      },
+      {
+        "meter": "strip",
+        "params": [
+          [
+            "hpfFreq",
+            "HPF FREQ"
+          ],
+          [
+            "lfGain",
+            "LF"
+          ],
+          [
+            "midGain",
+            "MID"
+          ],
+          [
+            "midFreq",
+            "MID FREQ"
+          ],
+          [
+            "hfGain",
+            "HF"
+          ],
+          [
+            "compThr",
+            "THRESHOLD"
+          ],
+          [
+            "compRatio",
+            "RATIO"
+          ],
+          [
+            "compAttack",
+            "ATTACK"
+          ],
+          [
+            "compRelease",
+            "RELEASE"
+          ]
+        ],
+        "title": "STRIP"
+      },
+      {
+        "meter": "",
+        "params": [
+          [
+            "enhSub",
+            "SUB"
+          ],
+          [
+            "enhGlue",
+            "GLUE"
+          ],
+          [
+            "enhHarm",
+            "HARMONICS"
+          ],
+          [
+            "enhAir",
+            "AIR"
+          ],
+          [
+            "enhSide",
+            "SIDE"
+          ]
+        ],
+        "title": "ENHANCER"
+      },
+      {
+        "meter": "max",
+        "params": [
+          [
+            "limThr",
+            "THRESHOLD"
+          ],
+          [
+            "limCeil",
+            "CEILING"
+          ],
+          [
+            "limRelease",
+            "RELEASE"
+          ],
+          [
+            "limLfMono",
+            "LF MONO"
+          ]
+        ],
+        "title": "LIMITER"
+      }
+    ],
+    "subtitle": "TRIDENT A SILKY MASTERING CHAIN",
+    "title": "TRIDENT A - SILKY"
+  }
+}
